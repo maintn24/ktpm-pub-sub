@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Dữ liệu sinh ra khi chạy chương trình
+da_gui.json
+hoc_phi_state.json
+*.tmp
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
